@@ -1,4 +1,3 @@
-# user-management-system-CLI
 # Offline User Management System (CLI)
 
 A Python-based CLI application that generates and manages sample users.
@@ -16,5 +15,3 @@ A Python-based CLI application that generates and manages sample users.
 
 ```bash
 python main.py
-OR
-py main.py
